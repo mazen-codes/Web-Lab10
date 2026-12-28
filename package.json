@@ -1,0 +1,30 @@
+{
+  "name": "cse343-lab10-service",
+  "version": "1.0.0",
+  "description": "Containerized Express and MongoDB REST API with automated CI checks and Railway deployment support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "docker",
+    "ci-cd",
+    "railway"
+  ],
+  "author": "mazen-codes <mazenhi1106@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.3.0",
+    "mongodb": "^6.20.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
