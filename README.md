@@ -91,9 +91,9 @@ docker compose up --build
    - Generate a public domain for the frontend service.
    - Add `CLIENT_URL=https://<frontend-domain>.up.railway.app` to the backend service variables so CORS allows browser requests.
 
-## Verifying "Wait for CI" (Task 6)
+## Live Deployments
 
-1. Push with passing tests to confirm a green GitHub Actions run and successful Railway deploy.
-2. Temporarily change the expected status in `app.test.js` (e.g., `201` instead of `200`), commit, and push.
-3. Confirm the Actions run fails (red) and Railway skips deployment.
-4. Restore the test, commit, and push to confirm CI passes (green) and Railway deploys again.
+- **Backend API:** `https://web-lab10-production-a6cb36a9.up.railway.app`
+- **Health Check:** `https://web-lab10-production-a6cb36a9.up.railway.app/api/health`
+- **Frontend UI (Bonus):** `https://perfect-enthusiasm-production-9f1679ad.up.railway.app`
+
