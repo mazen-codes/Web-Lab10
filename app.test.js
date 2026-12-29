@@ -4,7 +4,7 @@ const app = require("./app");
 describe("Backend service endpoints", () => {
   it("responds with status ok on GET /api/health", async () => {
     const response = await request(app).get("/api/health");
-    expect(response.statusCode).toBe(500);
+    expect(response.statusCode).toBe(200);
     expect(response.body).toEqual({ status: "ok" });
   });
 
